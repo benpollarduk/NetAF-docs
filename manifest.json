@@ -3173,7 +3173,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "NetAF.Rendering.IFrame",
-      "Summary": "<p sourcefile=\"api/NetAF.Rendering.IFrame.yml\" sourcestartlinenumber=\"1\">Represents any object that is a frame for displaying an interface.</p>\n"
+      "Summary": "<p sourcefile=\"api/NetAF.Rendering.IFrame.yml\" sourcestartlinenumber=\"1\">Represents any object that represents an in game frame which can be presented.</p>\n"
     },
     {
       "type": "ManagedReference",
