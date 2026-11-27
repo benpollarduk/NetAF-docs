@@ -12821,19 +12821,19 @@ references:
   isSpec: "True"
   fullName: NetAF.Rendering.FixedRateUpdatableFrame.Stop
   nameWithType: FixedRateUpdatableFrame.Stop
-- uid: NetAF.Rendering.FixedRateUpdatableFrame.ToString
-  name: ToString()
-  href: api/NetAF.Rendering.FixedRateUpdatableFrame.html#NetAF_Rendering_FixedRateUpdatableFrame_ToString
-  commentId: M:NetAF.Rendering.FixedRateUpdatableFrame.ToString
-  fullName: NetAF.Rendering.FixedRateUpdatableFrame.ToString()
-  nameWithType: FixedRateUpdatableFrame.ToString()
-- uid: NetAF.Rendering.FixedRateUpdatableFrame.ToString*
-  name: ToString
-  href: api/NetAF.Rendering.FixedRateUpdatableFrame.html#NetAF_Rendering_FixedRateUpdatableFrame_ToString_
-  commentId: Overload:NetAF.Rendering.FixedRateUpdatableFrame.ToString
+- uid: NetAF.Rendering.FixedRateUpdatableFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Rendering.FixedRateUpdatableFrame.html#NetAF_Rendering_FixedRateUpdatableFrame_ToPresentableString
+  commentId: M:NetAF.Rendering.FixedRateUpdatableFrame.ToPresentableString
+  fullName: NetAF.Rendering.FixedRateUpdatableFrame.ToPresentableString()
+  nameWithType: FixedRateUpdatableFrame.ToPresentableString()
+- uid: NetAF.Rendering.FixedRateUpdatableFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Rendering.FixedRateUpdatableFrame.html#NetAF_Rendering_FixedRateUpdatableFrame_ToPresentableString_
+  commentId: Overload:NetAF.Rendering.FixedRateUpdatableFrame.ToPresentableString
   isSpec: "True"
-  fullName: NetAF.Rendering.FixedRateUpdatableFrame.ToString
-  nameWithType: FixedRateUpdatableFrame.ToString
+  fullName: NetAF.Rendering.FixedRateUpdatableFrame.ToPresentableString
+  nameWithType: FixedRateUpdatableFrame.ToPresentableString
 - uid: NetAF.Rendering.FixedRateUpdatableFrame.Updated
   name: Updated
   href: api/NetAF.Rendering.FixedRateUpdatableFrame.html#NetAF_Rendering_FixedRateUpdatableFrame_Updated
@@ -13481,6 +13481,19 @@ references:
   commentId: T:NetAF.Rendering.IFrame
   fullName: NetAF.Rendering.IFrame
   nameWithType: IFrame
+- uid: NetAF.Rendering.IFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Rendering.IFrame.html#NetAF_Rendering_IFrame_ToPresentableString
+  commentId: M:NetAF.Rendering.IFrame.ToPresentableString
+  fullName: NetAF.Rendering.IFrame.ToPresentableString()
+  nameWithType: IFrame.ToPresentableString()
+- uid: NetAF.Rendering.IFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Rendering.IFrame.html#NetAF_Rendering_IFrame_ToPresentableString_
+  commentId: Overload:NetAF.Rendering.IFrame.ToPresentableString
+  isSpec: "True"
+  fullName: NetAF.Rendering.IFrame.ToPresentableString
+  nameWithType: IFrame.ToPresentableString
 - uid: NetAF.Rendering.IFramePresenter
   name: IFramePresenter
   href: api/NetAF.Rendering.IFramePresenter.html
@@ -18312,19 +18325,19 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.Stop
   nameWithType: GridAnimatedVisualFrame.Stop
-- uid: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToString
-  name: ToString()
-  href: api/NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.html#NetAF_Targets_Console_Rendering_GridAnimatedVisualFrame_ToString
-  commentId: M:NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToString
-  fullName: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToString()
-  nameWithType: GridAnimatedVisualFrame.ToString()
-- uid: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToString*
-  name: ToString
-  href: api/NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.html#NetAF_Targets_Console_Rendering_GridAnimatedVisualFrame_ToString_
-  commentId: Overload:NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToString
+- uid: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.html#NetAF_Targets_Console_Rendering_GridAnimatedVisualFrame_ToPresentableString
+  commentId: M:NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToPresentableString
+  fullName: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToPresentableString()
+  nameWithType: GridAnimatedVisualFrame.ToPresentableString()
+- uid: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.html#NetAF_Targets_Console_Rendering_GridAnimatedVisualFrame_ToPresentableString_
+  commentId: Overload:NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToPresentableString
   isSpec: "True"
-  fullName: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToString
-  nameWithType: GridAnimatedVisualFrame.ToString
+  fullName: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.ToPresentableString
+  nameWithType: GridAnimatedVisualFrame.ToPresentableString
 - uid: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.Updated
   name: Updated
   href: api/NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.html#NetAF_Targets_Console_Rendering_GridAnimatedVisualFrame_Updated
@@ -18686,19 +18699,19 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Console.Rendering.GridTextFrame.ShowCursor
   nameWithType: GridTextFrame.ShowCursor
-- uid: NetAF.Targets.Console.Rendering.GridTextFrame.ToString
-  name: ToString()
-  href: api/NetAF.Targets.Console.Rendering.GridTextFrame.html#NetAF_Targets_Console_Rendering_GridTextFrame_ToString
-  commentId: M:NetAF.Targets.Console.Rendering.GridTextFrame.ToString
-  fullName: NetAF.Targets.Console.Rendering.GridTextFrame.ToString()
-  nameWithType: GridTextFrame.ToString()
-- uid: NetAF.Targets.Console.Rendering.GridTextFrame.ToString*
-  name: ToString
-  href: api/NetAF.Targets.Console.Rendering.GridTextFrame.html#NetAF_Targets_Console_Rendering_GridTextFrame_ToString_
-  commentId: Overload:NetAF.Targets.Console.Rendering.GridTextFrame.ToString
+- uid: NetAF.Targets.Console.Rendering.GridTextFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Targets.Console.Rendering.GridTextFrame.html#NetAF_Targets_Console_Rendering_GridTextFrame_ToPresentableString
+  commentId: M:NetAF.Targets.Console.Rendering.GridTextFrame.ToPresentableString
+  fullName: NetAF.Targets.Console.Rendering.GridTextFrame.ToPresentableString()
+  nameWithType: GridTextFrame.ToPresentableString()
+- uid: NetAF.Targets.Console.Rendering.GridTextFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Targets.Console.Rendering.GridTextFrame.html#NetAF_Targets_Console_Rendering_GridTextFrame_ToPresentableString_
+  commentId: Overload:NetAF.Targets.Console.Rendering.GridTextFrame.ToPresentableString
   isSpec: "True"
-  fullName: NetAF.Targets.Console.Rendering.GridTextFrame.ToString
-  nameWithType: GridTextFrame.ToString
+  fullName: NetAF.Targets.Console.Rendering.GridTextFrame.ToPresentableString
+  nameWithType: GridTextFrame.ToPresentableString
 - uid: NetAF.Targets.Console.Rendering.GridVisualBuilder
   name: GridVisualBuilder
   href: api/NetAF.Targets.Console.Rendering.GridVisualBuilder.html
@@ -19123,19 +19136,19 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Console.Rendering.GridVisualFrame.ShowCursor
   nameWithType: GridVisualFrame.ShowCursor
-- uid: NetAF.Targets.Console.Rendering.GridVisualFrame.ToString
-  name: ToString()
-  href: api/NetAF.Targets.Console.Rendering.GridVisualFrame.html#NetAF_Targets_Console_Rendering_GridVisualFrame_ToString
-  commentId: M:NetAF.Targets.Console.Rendering.GridVisualFrame.ToString
-  fullName: NetAF.Targets.Console.Rendering.GridVisualFrame.ToString()
-  nameWithType: GridVisualFrame.ToString()
-- uid: NetAF.Targets.Console.Rendering.GridVisualFrame.ToString*
-  name: ToString
-  href: api/NetAF.Targets.Console.Rendering.GridVisualFrame.html#NetAF_Targets_Console_Rendering_GridVisualFrame_ToString_
-  commentId: Overload:NetAF.Targets.Console.Rendering.GridVisualFrame.ToString
+- uid: NetAF.Targets.Console.Rendering.GridVisualFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Targets.Console.Rendering.GridVisualFrame.html#NetAF_Targets_Console_Rendering_GridVisualFrame_ToPresentableString
+  commentId: M:NetAF.Targets.Console.Rendering.GridVisualFrame.ToPresentableString
+  fullName: NetAF.Targets.Console.Rendering.GridVisualFrame.ToPresentableString()
+  nameWithType: GridVisualFrame.ToPresentableString()
+- uid: NetAF.Targets.Console.Rendering.GridVisualFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Targets.Console.Rendering.GridVisualFrame.html#NetAF_Targets_Console_Rendering_GridVisualFrame_ToPresentableString_
+  commentId: Overload:NetAF.Targets.Console.Rendering.GridVisualFrame.ToPresentableString
   isSpec: "True"
-  fullName: NetAF.Targets.Console.Rendering.GridVisualFrame.ToString
-  nameWithType: GridVisualFrame.ToString
+  fullName: NetAF.Targets.Console.Rendering.GridVisualFrame.ToPresentableString
+  nameWithType: GridVisualFrame.ToPresentableString
 - uid: NetAF.Targets.Console.Rendering.GridVisualFrame.Width
   name: Width
   href: api/NetAF.Targets.Console.Rendering.GridVisualFrame.html#NetAF_Targets_Console_Rendering_GridVisualFrame_Width
@@ -20974,19 +20987,19 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Html.Rendering.HtmlFrame.Css
   nameWithType: HtmlFrame.Css
-- uid: NetAF.Targets.Html.Rendering.HtmlFrame.ToString
-  name: ToString()
-  href: api/NetAF.Targets.Html.Rendering.HtmlFrame.html#NetAF_Targets_Html_Rendering_HtmlFrame_ToString
-  commentId: M:NetAF.Targets.Html.Rendering.HtmlFrame.ToString
-  fullName: NetAF.Targets.Html.Rendering.HtmlFrame.ToString()
-  nameWithType: HtmlFrame.ToString()
-- uid: NetAF.Targets.Html.Rendering.HtmlFrame.ToString*
-  name: ToString
-  href: api/NetAF.Targets.Html.Rendering.HtmlFrame.html#NetAF_Targets_Html_Rendering_HtmlFrame_ToString_
-  commentId: Overload:NetAF.Targets.Html.Rendering.HtmlFrame.ToString
+- uid: NetAF.Targets.Html.Rendering.HtmlFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Targets.Html.Rendering.HtmlFrame.html#NetAF_Targets_Html_Rendering_HtmlFrame_ToPresentableString
+  commentId: M:NetAF.Targets.Html.Rendering.HtmlFrame.ToPresentableString
+  fullName: NetAF.Targets.Html.Rendering.HtmlFrame.ToPresentableString()
+  nameWithType: HtmlFrame.ToPresentableString()
+- uid: NetAF.Targets.Html.Rendering.HtmlFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Targets.Html.Rendering.HtmlFrame.html#NetAF_Targets_Html_Rendering_HtmlFrame_ToPresentableString_
+  commentId: Overload:NetAF.Targets.Html.Rendering.HtmlFrame.ToPresentableString
   isSpec: "True"
-  fullName: NetAF.Targets.Html.Rendering.HtmlFrame.ToString
-  nameWithType: HtmlFrame.ToString
+  fullName: NetAF.Targets.Html.Rendering.HtmlFrame.ToPresentableString
+  nameWithType: HtmlFrame.ToPresentableString
 - uid: NetAF.Targets.Html.Rendering.HtmlRenderProperties
   name: HtmlRenderProperties
   href: api/NetAF.Targets.Html.Rendering.HtmlRenderProperties.html
@@ -22493,19 +22506,19 @@ references:
   fullName.vb: NetAF.Targets.Markup.Rendering.MarkupFrame.New
   nameWithType: MarkupFrame.MarkupFrame
   nameWithType.vb: MarkupFrame.New
-- uid: NetAF.Targets.Markup.Rendering.MarkupFrame.ToString
-  name: ToString()
-  href: api/NetAF.Targets.Markup.Rendering.MarkupFrame.html#NetAF_Targets_Markup_Rendering_MarkupFrame_ToString
-  commentId: M:NetAF.Targets.Markup.Rendering.MarkupFrame.ToString
-  fullName: NetAF.Targets.Markup.Rendering.MarkupFrame.ToString()
-  nameWithType: MarkupFrame.ToString()
-- uid: NetAF.Targets.Markup.Rendering.MarkupFrame.ToString*
-  name: ToString
-  href: api/NetAF.Targets.Markup.Rendering.MarkupFrame.html#NetAF_Targets_Markup_Rendering_MarkupFrame_ToString_
-  commentId: Overload:NetAF.Targets.Markup.Rendering.MarkupFrame.ToString
+- uid: NetAF.Targets.Markup.Rendering.MarkupFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Targets.Markup.Rendering.MarkupFrame.html#NetAF_Targets_Markup_Rendering_MarkupFrame_ToPresentableString
+  commentId: M:NetAF.Targets.Markup.Rendering.MarkupFrame.ToPresentableString
+  fullName: NetAF.Targets.Markup.Rendering.MarkupFrame.ToPresentableString()
+  nameWithType: MarkupFrame.ToPresentableString()
+- uid: NetAF.Targets.Markup.Rendering.MarkupFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Targets.Markup.Rendering.MarkupFrame.html#NetAF_Targets_Markup_Rendering_MarkupFrame_ToPresentableString_
+  commentId: Overload:NetAF.Targets.Markup.Rendering.MarkupFrame.ToPresentableString
   isSpec: "True"
-  fullName: NetAF.Targets.Markup.Rendering.MarkupFrame.ToString
-  nameWithType: MarkupFrame.ToString
+  fullName: NetAF.Targets.Markup.Rendering.MarkupFrame.ToPresentableString
+  nameWithType: MarkupFrame.ToPresentableString
 - uid: NetAF.Targets.Markup.Rendering.MarkupRenderProperties
   name: MarkupRenderProperties
   href: api/NetAF.Targets.Markup.Rendering.MarkupRenderProperties.html
@@ -23522,19 +23535,19 @@ references:
   fullName.vb: NetAF.Targets.Text.Rendering.TextFrame.New
   nameWithType: TextFrame.TextFrame
   nameWithType.vb: TextFrame.New
-- uid: NetAF.Targets.Text.Rendering.TextFrame.ToString
-  name: ToString()
-  href: api/NetAF.Targets.Text.Rendering.TextFrame.html#NetAF_Targets_Text_Rendering_TextFrame_ToString
-  commentId: M:NetAF.Targets.Text.Rendering.TextFrame.ToString
-  fullName: NetAF.Targets.Text.Rendering.TextFrame.ToString()
-  nameWithType: TextFrame.ToString()
-- uid: NetAF.Targets.Text.Rendering.TextFrame.ToString*
-  name: ToString
-  href: api/NetAF.Targets.Text.Rendering.TextFrame.html#NetAF_Targets_Text_Rendering_TextFrame_ToString_
-  commentId: Overload:NetAF.Targets.Text.Rendering.TextFrame.ToString
+- uid: NetAF.Targets.Text.Rendering.TextFrame.ToPresentableString
+  name: ToPresentableString()
+  href: api/NetAF.Targets.Text.Rendering.TextFrame.html#NetAF_Targets_Text_Rendering_TextFrame_ToPresentableString
+  commentId: M:NetAF.Targets.Text.Rendering.TextFrame.ToPresentableString
+  fullName: NetAF.Targets.Text.Rendering.TextFrame.ToPresentableString()
+  nameWithType: TextFrame.ToPresentableString()
+- uid: NetAF.Targets.Text.Rendering.TextFrame.ToPresentableString*
+  name: ToPresentableString
+  href: api/NetAF.Targets.Text.Rendering.TextFrame.html#NetAF_Targets_Text_Rendering_TextFrame_ToPresentableString_
+  commentId: Overload:NetAF.Targets.Text.Rendering.TextFrame.ToPresentableString
   isSpec: "True"
-  fullName: NetAF.Targets.Text.Rendering.TextFrame.ToString
-  nameWithType: TextFrame.ToString
+  fullName: NetAF.Targets.Text.Rendering.TextFrame.ToPresentableString
+  nameWithType: TextFrame.ToPresentableString
 - uid: NetAF.Targets.Text.Rendering.TextRenderProperties
   name: TextRenderProperties
   href: api/NetAF.Targets.Text.Rendering.TextRenderProperties.html
