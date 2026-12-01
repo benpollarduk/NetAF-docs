@@ -123,13 +123,13 @@
   <h3 id="constructors">Constructors
 </h3>
   <a id="NetAF_Logic_Modes_AnimationMode__ctor_" data-uid="NetAF.Logic.Modes.AnimationMode.#ctor*"></a>
-  <h4 id="NetAF_Logic_Modes_AnimationMode__ctor_NetAF_Rendering_Animation_" data-uid="NetAF.Logic.Modes.AnimationMode.#ctor(NetAF.Rendering.Animation)">AnimationMode(Animation)</h4>
+  <h4 id="NetAF_Logic_Modes_AnimationMode__ctor_NetAF_Rendering_Animation_NetAF_Logic_Callbacks_AnimationEndCallback_" data-uid="NetAF.Logic.Modes.AnimationMode.#ctor(NetAF.Rendering.Animation,NetAF.Logic.Callbacks.AnimationEndCallback)">AnimationMode(Animation, AnimationEndCallback)</h4>
   <div class="markdown level1 summary"><p>Provides a mode for displaying an animation.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="declaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public AnimationMode(Animation animation)</code></pre>
+    <pre><code class="lang-csharp hljs">public AnimationMode(Animation animation, AnimationEndCallback endCallback = null)</code></pre>
   </div>
   <h5 class="parameters">Parameters</h5>
   <table class="table table-bordered table-condensed">
@@ -145,6 +145,12 @@
         <td><a class="xref" href="NetAF.Rendering.Animation.html">Animation</a></td>
         <td><span class="parametername">animation</span></td>
         <td><p>The animation.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="NetAF.Logic.Callbacks.AnimationEndCallback.html">AnimationEndCallback</a></td>
+        <td><span class="parametername">endCallback</span></td>
+        <td><p>An optional callback to invoke when the animation ends.</p>
 </td>
       </tr>
     </tbody>

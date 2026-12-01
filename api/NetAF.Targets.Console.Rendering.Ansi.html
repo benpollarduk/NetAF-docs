@@ -144,13 +144,13 @@
       </tr>
     </tbody>
   </table>
-  <h4 id="NetAF_Targets_Console_Rendering_Ansi_ANSI_SHOW_CURSOR" data-uid="NetAF.Targets.Console.Rendering.Ansi.ANSI_SHOW_CURSOR">ANSI_SHOW_CURSOR</h4>
-  <div class="markdown level1 summary"><p>Get the ANSI escape sequence to show the cursor.</p>
+  <h4 id="NetAF_Targets_Console_Rendering_Ansi_ANSI_SET_BACKGROUND" data-uid="NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_BACKGROUND">ANSI_SET_BACKGROUND</h4>
+  <div class="markdown level1 summary"><p>Get the ANSI escape sequence to set the background color.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="declaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public const string ANSI_SHOW_CURSOR = &quot;\u001b[?25h&quot;</code></pre>
+    <pre><code class="lang-csharp hljs">public const string ANSI_SET_BACKGROUND = &quot;\u001b[48;2;&quot;</code></pre>
   </div>
   <h5 class="fieldValue">Field Value</h5>
   <table class="table table-bordered table-condensed">
@@ -167,13 +167,59 @@
       </tr>
     </tbody>
   </table>
-  <h4 id="NetAF_Targets_Console_Rendering_Ansi_NO_COLOR" data-uid="NetAF.Targets.Console.Rendering.Ansi.NO_COLOR">NO_COLOR</h4>
-  <div class="markdown level1 summary"><p>Get the value for the NO_COLOR environment variable.</p>
+  <h4 id="NetAF_Targets_Console_Rendering_Ansi_ANSI_SET_CURSOR_POSITION" data-uid="NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_CURSOR_POSITION">ANSI_SET_CURSOR_POSITION</h4>
+  <div class="markdown level1 summary"><p>Get the ANSI escape sequence to set the cursor position.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="declaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public const string NO_COLOR = &quot;NO_COLOR&quot;</code></pre>
+    <pre><code class="lang-csharp hljs">public const string ANSI_SET_CURSOR_POSITION = &quot;\u001b[&quot;</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="NetAF_Targets_Console_Rendering_Ansi_ANSI_SET_FOREGROUND" data-uid="NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_FOREGROUND">ANSI_SET_FOREGROUND</h4>
+  <div class="markdown level1 summary"><p>Get the ANSI escape sequence to set the foreground color.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string ANSI_SET_FOREGROUND = &quot;\u001b[38;2;&quot;</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="NetAF_Targets_Console_Rendering_Ansi_ANSI_SHOW_CURSOR" data-uid="NetAF.Targets.Console.Rendering.Ansi.ANSI_SHOW_CURSOR">ANSI_SHOW_CURSOR</h4>
+  <div class="markdown level1 summary"><p>Get the ANSI escape sequence to show the cursor.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="declaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string ANSI_SHOW_CURSOR = &quot;\u001b[?25h&quot;</code></pre>
   </div>
   <h5 class="fieldValue">Field Value</h5>
   <table class="table table-bordered table-condensed">
@@ -433,31 +479,6 @@
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></td>
         <td><p>The ANSI escape sequence.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  <a id="NetAF_Targets_Console_Rendering_Ansi_IsColorSuppressed_" data-uid="NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed*"></a>
-  <h4 id="NetAF_Targets_Console_Rendering_Ansi_IsColorSuppressed" data-uid="NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed">IsColorSuppressed()</h4>
-  <div class="markdown level1 summary"><p>Determine if color is suppressed. If the NO_COLOR environment variable is present and set to anything other than '0' or 'false' this will return true.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="declaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static bool IsColorSuppressed()</code></pre>
-  </div>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></td>
-        <td><p>True if the NO_COLOR environment variable is present and set to anything other than an empty string, else false.</p>
 </td>
       </tr>
     </tbody>

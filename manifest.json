@@ -2155,6 +2155,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/NetAF.Logic.Callbacks.AnimationEndCallback.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/NetAF.Logic.Callbacks.AnimationEndCallback.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "NetAF.Logic.Callbacks.AnimationEndCallback",
+      "Summary": "<p sourcefile=\"api/NetAF.Logic.Callbacks.AnimationEndCallback.yml\" sourcestartlinenumber=\"1\">Represents the callback used for when an animation ends.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/NetAF.Logic.Callbacks.GameSetupCallback.yml",
       "output": {
         ".html": {
@@ -3173,7 +3187,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "NetAF.Rendering.IFrame",
-      "Summary": "<p sourcefile=\"api/NetAF.Rendering.IFrame.yml\" sourcestartlinenumber=\"1\">Represents any object that represents an in game frame which can be presented.</p>\n"
+      "Summary": "<p sourcefile=\"api/NetAF.Rendering.IFrame.yml\" sourcestartlinenumber=\"1\">Represents any object that represents a presentable frame.</p>\n"
     },
     {
       "type": "ManagedReference",

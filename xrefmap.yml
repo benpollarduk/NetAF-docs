@@ -9796,6 +9796,12 @@ references:
   commentId: N:NetAF.Logic.Callbacks
   fullName: NetAF.Logic.Callbacks
   nameWithType: NetAF.Logic.Callbacks
+- uid: NetAF.Logic.Callbacks.AnimationEndCallback
+  name: AnimationEndCallback
+  href: api/NetAF.Logic.Callbacks.AnimationEndCallback.html
+  commentId: T:NetAF.Logic.Callbacks.AnimationEndCallback
+  fullName: NetAF.Logic.Callbacks.AnimationEndCallback
+  nameWithType: AnimationEndCallback
 - uid: NetAF.Logic.Callbacks.GameSetupCallback
   name: GameSetupCallback
   href: api/NetAF.Logic.Callbacks.GameSetupCallback.html
@@ -10721,15 +10727,15 @@ references:
   commentId: T:NetAF.Logic.Modes.AnimationMode
   fullName: NetAF.Logic.Modes.AnimationMode
   nameWithType: AnimationMode
-- uid: NetAF.Logic.Modes.AnimationMode.#ctor(NetAF.Rendering.Animation)
-  name: AnimationMode(Animation)
-  href: api/NetAF.Logic.Modes.AnimationMode.html#NetAF_Logic_Modes_AnimationMode__ctor_NetAF_Rendering_Animation_
-  commentId: M:NetAF.Logic.Modes.AnimationMode.#ctor(NetAF.Rendering.Animation)
-  name.vb: New(Animation)
-  fullName: NetAF.Logic.Modes.AnimationMode.AnimationMode(NetAF.Rendering.Animation)
-  fullName.vb: NetAF.Logic.Modes.AnimationMode.New(NetAF.Rendering.Animation)
-  nameWithType: AnimationMode.AnimationMode(Animation)
-  nameWithType.vb: AnimationMode.New(Animation)
+- uid: NetAF.Logic.Modes.AnimationMode.#ctor(NetAF.Rendering.Animation,NetAF.Logic.Callbacks.AnimationEndCallback)
+  name: AnimationMode(Animation, AnimationEndCallback)
+  href: api/NetAF.Logic.Modes.AnimationMode.html#NetAF_Logic_Modes_AnimationMode__ctor_NetAF_Rendering_Animation_NetAF_Logic_Callbacks_AnimationEndCallback_
+  commentId: M:NetAF.Logic.Modes.AnimationMode.#ctor(NetAF.Rendering.Animation,NetAF.Logic.Callbacks.AnimationEndCallback)
+  name.vb: New(Animation, AnimationEndCallback)
+  fullName: NetAF.Logic.Modes.AnimationMode.AnimationMode(NetAF.Rendering.Animation, NetAF.Logic.Callbacks.AnimationEndCallback)
+  fullName.vb: NetAF.Logic.Modes.AnimationMode.New(NetAF.Rendering.Animation, NetAF.Logic.Callbacks.AnimationEndCallback)
+  nameWithType: AnimationMode.AnimationMode(Animation, AnimationEndCallback)
+  nameWithType.vb: AnimationMode.New(Animation, AnimationEndCallback)
 - uid: NetAF.Logic.Modes.AnimationMode.#ctor*
   name: AnimationMode
   href: api/NetAF.Logic.Modes.AnimationMode.html#NetAF_Logic_Modes_AnimationMode__ctor_
@@ -12769,6 +12775,12 @@ references:
   isSpec: "True"
   fullName: NetAF.Rendering.FixedRateUpdatableFrame.CurrentFrame
   nameWithType: FixedRateUpdatableFrame.CurrentFrame
+- uid: NetAF.Rendering.FixedRateUpdatableFrame.Finished
+  name: Finished
+  href: api/NetAF.Rendering.FixedRateUpdatableFrame.html#NetAF_Rendering_FixedRateUpdatableFrame_Finished
+  commentId: E:NetAF.Rendering.FixedRateUpdatableFrame.Finished
+  fullName: NetAF.Rendering.FixedRateUpdatableFrame.Finished
+  nameWithType: FixedRateUpdatableFrame.Finished
 - uid: NetAF.Rendering.FixedRateUpdatableFrame.Frames
   name: Frames
   href: api/NetAF.Rendering.FixedRateUpdatableFrame.html#NetAF_Rendering_FixedRateUpdatableFrame_Frames
@@ -13535,6 +13547,12 @@ references:
   commentId: T:NetAF.Rendering.IUpdatableFrame
   fullName: NetAF.Rendering.IUpdatableFrame
   nameWithType: IUpdatableFrame
+- uid: NetAF.Rendering.IUpdatableFrame.Finished
+  name: Finished
+  href: api/NetAF.Rendering.IUpdatableFrame.html#NetAF_Rendering_IUpdatableFrame_Finished
+  commentId: E:NetAF.Rendering.IUpdatableFrame.Finished
+  fullName: NetAF.Rendering.IUpdatableFrame.Finished
+  nameWithType: IUpdatableFrame.Finished
 - uid: NetAF.Rendering.IUpdatableFrame.Start
   name: Start()
   href: api/NetAF.Rendering.IUpdatableFrame.html#NetAF_Rendering_IUpdatableFrame_Start
@@ -15115,6 +15133,24 @@ references:
   commentId: F:NetAF.Targets.Console.Rendering.Ansi.ANSI_HIDE_CURSOR
   fullName: NetAF.Targets.Console.Rendering.Ansi.ANSI_HIDE_CURSOR
   nameWithType: Ansi.ANSI_HIDE_CURSOR
+- uid: NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_BACKGROUND
+  name: ANSI_SET_BACKGROUND
+  href: api/NetAF.Targets.Console.Rendering.Ansi.html#NetAF_Targets_Console_Rendering_Ansi_ANSI_SET_BACKGROUND
+  commentId: F:NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_BACKGROUND
+  fullName: NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_BACKGROUND
+  nameWithType: Ansi.ANSI_SET_BACKGROUND
+- uid: NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_CURSOR_POSITION
+  name: ANSI_SET_CURSOR_POSITION
+  href: api/NetAF.Targets.Console.Rendering.Ansi.html#NetAF_Targets_Console_Rendering_Ansi_ANSI_SET_CURSOR_POSITION
+  commentId: F:NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_CURSOR_POSITION
+  fullName: NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_CURSOR_POSITION
+  nameWithType: Ansi.ANSI_SET_CURSOR_POSITION
+- uid: NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_FOREGROUND
+  name: ANSI_SET_FOREGROUND
+  href: api/NetAF.Targets.Console.Rendering.Ansi.html#NetAF_Targets_Console_Rendering_Ansi_ANSI_SET_FOREGROUND
+  commentId: F:NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_FOREGROUND
+  fullName: NetAF.Targets.Console.Rendering.Ansi.ANSI_SET_FOREGROUND
+  nameWithType: Ansi.ANSI_SET_FOREGROUND
 - uid: NetAF.Targets.Console.Rendering.Ansi.ANSI_SHOW_CURSOR
   name: ANSI_SHOW_CURSOR
   href: api/NetAF.Targets.Console.Rendering.Ansi.html#NetAF_Targets_Console_Rendering_Ansi_ANSI_SHOW_CURSOR
@@ -15181,25 +15217,6 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Console.Rendering.Ansi.GetAnsiForegroundEscapeSequence
   nameWithType: Ansi.GetAnsiForegroundEscapeSequence
-- uid: NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed
-  name: IsColorSuppressed()
-  href: api/NetAF.Targets.Console.Rendering.Ansi.html#NetAF_Targets_Console_Rendering_Ansi_IsColorSuppressed
-  commentId: M:NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed
-  fullName: NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed()
-  nameWithType: Ansi.IsColorSuppressed()
-- uid: NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed*
-  name: IsColorSuppressed
-  href: api/NetAF.Targets.Console.Rendering.Ansi.html#NetAF_Targets_Console_Rendering_Ansi_IsColorSuppressed_
-  commentId: Overload:NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed
-  isSpec: "True"
-  fullName: NetAF.Targets.Console.Rendering.Ansi.IsColorSuppressed
-  nameWithType: Ansi.IsColorSuppressed
-- uid: NetAF.Targets.Console.Rendering.Ansi.NO_COLOR
-  name: NO_COLOR
-  href: api/NetAF.Targets.Console.Rendering.Ansi.html#NetAF_Targets_Console_Rendering_Ansi_NO_COLOR
-  commentId: F:NetAF.Targets.Console.Rendering.Ansi.NO_COLOR
-  fullName: NetAF.Targets.Console.Rendering.Ansi.NO_COLOR
-  nameWithType: Ansi.NO_COLOR
 - uid: NetAF.Targets.Console.Rendering.AnsiCell
   name: AnsiCell
   href: api/NetAF.Targets.Console.Rendering.AnsiCell.html
@@ -16376,6 +16393,19 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.GetPresentableSize
   nameWithType: ConsoleWriterPresenter.GetPresentableSize
+- uid: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.IsColorSuppressed
+  name: IsColorSuppressed()
+  href: api/NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.html#NetAF_Targets_Console_Rendering_ConsoleWriterPresenter_IsColorSuppressed
+  commentId: M:NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.IsColorSuppressed
+  fullName: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.IsColorSuppressed()
+  nameWithType: ConsoleWriterPresenter.IsColorSuppressed()
+- uid: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.IsColorSuppressed*
+  name: IsColorSuppressed
+  href: api/NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.html#NetAF_Targets_Console_Rendering_ConsoleWriterPresenter_IsColorSuppressed_
+  commentId: Overload:NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.IsColorSuppressed
+  isSpec: "True"
+  fullName: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.IsColorSuppressed
+  nameWithType: ConsoleWriterPresenter.IsColorSuppressed
 - uid: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.Present(System.String)
   name: Present(string)
   href: api/NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.html#NetAF_Targets_Console_Rendering_ConsoleWriterPresenter_Present_System_String_
@@ -16392,6 +16422,22 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.Present
   nameWithType: ConsoleWriterPresenter.Present
+- uid: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.RemoveColorEscapeSequences(System.String)
+  name: RemoveColorEscapeSequences(string)
+  href: api/NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.html#NetAF_Targets_Console_Rendering_ConsoleWriterPresenter_RemoveColorEscapeSequences_System_String_
+  commentId: M:NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.RemoveColorEscapeSequences(System.String)
+  name.vb: RemoveColorEscapeSequences(String)
+  fullName: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.RemoveColorEscapeSequences(string)
+  fullName.vb: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.RemoveColorEscapeSequences(String)
+  nameWithType: ConsoleWriterPresenter.RemoveColorEscapeSequences(string)
+  nameWithType.vb: ConsoleWriterPresenter.RemoveColorEscapeSequences(String)
+- uid: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.RemoveColorEscapeSequences*
+  name: RemoveColorEscapeSequences
+  href: api/NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.html#NetAF_Targets_Console_Rendering_ConsoleWriterPresenter_RemoveColorEscapeSequences_
+  commentId: Overload:NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.RemoveColorEscapeSequences
+  isSpec: "True"
+  fullName: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.RemoveColorEscapeSequences
+  nameWithType: ConsoleWriterPresenter.RemoveColorEscapeSequences
 - uid: NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.ToString
   name: ToString()
   href: api/NetAF.Targets.Console.Rendering.ConsoleWriterPresenter.html#NetAF_Targets_Console_Rendering_ConsoleWriterPresenter_ToString
@@ -18218,6 +18264,12 @@ references:
   isSpec: "True"
   fullName: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.CursorTop
   nameWithType: GridAnimatedVisualFrame.CursorTop
+- uid: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.Finished
+  name: Finished
+  href: api/NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.html#NetAF_Targets_Console_Rendering_GridAnimatedVisualFrame_Finished
+  commentId: E:NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.Finished
+  fullName: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.Finished
+  nameWithType: GridAnimatedVisualFrame.Finished
 - uid: NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.Frames
   name: Frames
   href: api/NetAF.Targets.Console.Rendering.GridAnimatedVisualFrame.html#NetAF_Targets_Console_Rendering_GridAnimatedVisualFrame_Frames
